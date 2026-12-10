@@ -1,0 +1,35 @@
+﻿================================================================================
+TABLUT CHALLENGE 2026/2027 — SUBMISSION MANIFEST
+================================================================================
+
+Team / Player Name : DajeGeppetto (Daniel Corral Durán // Luca Peratella)
+Repository URL     : https://github.com/MercuryDCD/Tablut-FundamentalsAIMASTER
+Default Branch     : main
+Submission Target  : Virtual Machine Appliance (OVA)
+Submission Date    : 2026-11-21 13:15:41
+
+--------------------------------------------------------------------------------
+1. INSTITUTIONAL ONEDRIVE DOWNLOAD LINK
+--------------------------------------------------------------------------------
+https://liveunibo-my.sharepoint.com/:f:/g/personal/daniel_corralduran_studio_unibo_it/IgCYxGQx1517RLyHRDZxH-kLAQyKRcXMS3j3YA-YXi2zMmw?e=qsosLU
+
+--------------------------------------------------------------------------------
+2. APPLIANCE INTEGRITY (SHA-256 CHECKSUM)
+--------------------------------------------------------------------------------
+File Name   : DajeGepetto_Tablut_Submission.ova
+File Size   : 2.73 GB
+SHA-256     : A0F59E6E225006B5519D54FEA4DAF0D7A1B7643E6DA955B1DDECE2F8617C5C8D
+
+--------------------------------------------------------------------------------
+3. COMMAND-LINE EXECUTION IN VM
+--------------------------------------------------------------------------------
+The player is strictly installed at:
+  /home/tablut/tablut/runmyplayer.sh
+
+Execution Syntax:
+  /home/tablut/tablut/runmyplayer.sh <ROLE> <TIMEOUT_SECONDS> <SERVER_IP>
+
+Examples:
+  /home/tablut/tablut/runmyplayer.sh WHITE 60 192.168.1.50
+  /home/tablut/tablut/runmyplayer.sh BLACK 30 127.0.0.1
+  /home/tablut/tablut/runmyplayer.sh wHitE 15 127.0.0.1
