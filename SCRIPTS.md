@@ -198,7 +198,7 @@ Comprobación mínima de sanidad end-to-end contra `RandomPlayer.jar`.
 ## 5. Torneos y Benchmarking contra Rivales
 
 ### 5.1 Torneo Multi-Rival (`scripts/tournament_vs_opponents.ps1`)
-Harness de torneo automatizado que enfrenta a DajeGeppetto contra los motores de referencia de la competición UNIBO disponibles en [`competitors/`](competitors) y [`team/`](team). Garantiza simetría de color (partidas pares alternando White/Black).
+Harness de torneo automatizado que enfrenta a DajeGeppetto contra los motores de referencia de la competición UNIBO (`competitors/` y `team/`, eliminados en la limpieza post-competición). Garantiza simetría de color (partidas pares alternando White/Black).
 
 * **Rivales configurados:**
   1. `brainmates`: **BrAInmates** (Campeón absoluto del torneo UNIBO 2020).

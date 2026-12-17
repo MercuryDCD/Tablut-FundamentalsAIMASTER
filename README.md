@@ -1,6 +1,6 @@
 # DajeGeppetto — Ashton Tablut Engine
 
-> **UNIBO Tablut Challenge (A.A. 2026/2027)**  
+> **UNIBO Tablut Challenge (A.A. 2026/2027) — 3rd Place Overall**  
 > *Fundamentals of Artificial Intelligence and Knowledge Representation*  
 > **Authors:** Daniel Corral Durán, Luca Peratella
 
